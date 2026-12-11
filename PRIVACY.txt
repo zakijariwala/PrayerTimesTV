@@ -1,0 +1,14 @@
+PrayerTimesTV privacy policy
+Last updated: 11 December 2026
+
+PrayerTimesTV does not collect, sell or share personal data. It has no accounts, ads, analytics or tracking, and it does not ask for your location. The city and settings you choose stay on your TV and are removed when you uninstall the app.
+
+The app uses the internet for two things:
+- The correct time, from public time servers run by Google and Cloudflare.
+- Islamic month dates, from a public file on GitHub.
+
+Like any internet request, these show your internet (IP) address to those companies, which handle it under their own privacy policies. The app sends them nothing about you.
+
+Children: the app is suitable for all ages and collects no data from anyone.
+
+Contact: use the developer email shown on the app's Google Play page.
