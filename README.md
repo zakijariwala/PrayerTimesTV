@@ -5,7 +5,7 @@ Shia prayer times, Islamic dates and holy city photos for Android TV and Google 
 ## Install on your TV
 
 1. On the TV, open the Play Store and install **Downloader by AFTVnews**.
-2. Open Downloader and enter: `github.com/zakijariwala/PrayerTimesTV/releases/latest/download/PrayerTimesTV.apk`
+2. Open Downloader and enter the code **7362101**
 3. When the TV asks, allow Downloader to install apps. Go back and press **Install**.
 4. Open **PrayerTimesTV**.
 
