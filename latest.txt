@@ -1,2 +1,2 @@
-999999999
-Test: new version available.
+494465
+New version ready: open Downloader and enter the code again.
